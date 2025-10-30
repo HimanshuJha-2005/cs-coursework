@@ -1,0 +1,5 @@
+print("We will be converting a decimal number to binary")
+n = int(input("Enter a decimal number: "))
+print("Converting to binary...")
+bin_n = "{0:b}".format(n)
+print("The binary representation of", n, "is:", bin_n)
